@@ -1,6 +1,8 @@
-Name: Sania Redkar
+Pojcect title: Assignment 1
+Student Name: Sania Redkar
 Roll no. 20
 class: MScI DS SY
-Subject:Basic toolkit for Research
-College : Goa University
-
+GitHub username : Sania1808
+Purpose of the repository:Assignment submission
+objectives: Learning Github
+Commands learned: Status ,Push ,Add,Commit etc
