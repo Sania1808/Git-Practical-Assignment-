@@ -1,5 +1,8 @@
-Name - Vardhan 
-Roll number - 26
-Class - Msci part 2
-Subject - Basic toolkit for research
-College - GBS
+Pojcect title: Assignment 1
+Student Name: Sania Redkar
+Roll no. 20
+class: MScI DS SY
+GitHub username : Sania1808
+Purpose of the repository:Assignment submission
+objectives: Learning Github
+Commands learned: Status ,Push ,Add,Commit etc
